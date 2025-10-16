@@ -1,0 +1,88 @@
+body {
+    font-family: "Fira Code", monospace;
+}
+
+.card {
+    height: 95%;
+    margin-top: 20px !important;
+    margin-bottom: 20px !important;
+}
+
+/* .card-img-top {
+    width: 100%;
+    height: 90%;
+    object-fit: cover;
+} */
+
+.card-body {
+    padding: 10px;
+}
+
+/* Başlık ve menüleri soldan sağa dizmek için */
+.header {
+    display: inline-table;
+    align-items: center;
+    justify-content: space-between;
+    margin: 30px;
+}
+
+.header h1 {
+    margin-bottom: 0;
+}
+
+/* .list-group {
+    display: block;
+}
+
+.list-group-item {
+    margin-right: 40px !important;
+} */
+
+.nav-item:hover {
+    transition: 0.7s;
+    background-color: rgb(255, 250, 101);
+}
+
+#mnuelem {
+    transition: 0.7s;
+    border-radius: 5px;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.navbar {
+    margin: 30px;
+}
+
+#ustten {
+    margin: 30px;
+    margin-bottom: 70px;
+}
+
+
+/*  */
+
+.kt-eticikolata {
+    display: none;
+}
+
+.kt-ikram {
+    display: none;
+}
+
+img {
+    user-select: none;
+    pointer-events: none;
+}
+
+/* Düğme stilini özelleştirme */
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
